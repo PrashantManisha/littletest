@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shree Little Paradise Basic Boarding School - Marching towards the light. Aalital Rural Municipality-5, Gobas, Dadeldhura, Nepal">
+<title>Shree Little Paradise Basic Boarding School</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a class="nav-brand" href="#home">
+    <div class="nav-logo">LP</div>
+    <div class="nav-name">Shree Little Paradise Basic Boarding School</div>
+  </a>
+  <div class="nav-links" id="navLinks">
+    <a href="#home"><span data-lang="en">Home</span><span data-lang="np">गृहपृष्ठ</span></a>
+    <a href="#about"><span data-lang="en">About</span><span data-lang="np">हाम्रोबारे</span></a>
+    <a href="#admissions"><span data-lang="en">Admissions</span><span data-lang="np">भर्ना</span></a>
+    <a href="#academics"><span data-lang="en">Academics</span><span data-lang="np">शैक्षिक</span></a>
+    <a href="#features"><span data-lang="en">Facilities</span><span data-lang="np">सुविधाहरू</span></a>
+    <a href="#notices"><span data-lang="en">Notices</span><span data-lang="np">सूचना</span></a>
+    <a href="#gallery"><span data-lang="en">Gallery</span><span data-lang="np">ग्यालेरी</span></a>
+    <a href="#contact"><span data-lang="en">Contact</span><span data-lang="np">सम्पर्क</span></a>
+  </div>
+  <div class="nav-right">
+    <div class="lang-toggle">
+      <button class="lang-btn active" id="btnEN" onclick="setLang('en')">EN</button>
+      <button class="lang-btn" id="btnNP" onclick="setLang('np')">NP</button>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge fade-in">🎓 <span data-lang="en">Admission Open 2083</span><span data-lang="np">भर्ना खुला छ २०८३</span></div>
+      <h1 class="hero-title fade-in delay-1">
+        <span data-lang="en">Shree Little Paradise<br><span style="color:var(--green-dark)">Basic Boarding School</span></span>
+        <span data-lang="np">श्री लिटल प्याराडाइज<br><span style="color:var(--green-dark)">आधारभूत बोर्डिङ्ग स्कूल</span></span>
+      </h1>
+      <p class="hero-subtitle-np fade-in delay-2" data-lang="np">श्री लिटल प्याराडाइज आधारभूत बोर्डिङ्ग स्कूल</p>
+      <p class="hero-motto fade-in delay-2">✨ <span data-lang="en">"Marching towards the light"</span><span data-lang="np">"प्रकाशतर्फ अग्रसर"</span></p>
+      <p class="hero-location fade-in delay-2">📍 <span data-lang="en">Aalital Rural Municipality-5, Gobas, Dadeldhura, Nepal</span><span data-lang="np">आलीताल गाउँपालिका-५, गोबास, डडेलधुरा, नेपाल</span></p>
+      <div class="hero-highlights fade-in delay-3">
+        <div class="highlight-chip"><span class="chip-icon">👨‍🏫</span><span data-lang="en">Expert Teachers</span><span data-lang="np">अनुभवी शिक्षकहरू</span></div>
+        <div class="highlight-chip"><span class="chip-icon">🛡️</span><span data-lang="en">Safe Environment</span><span data-lang="np">सुरक्षित वातावरण</span></div>
+        <div class="highlight-chip"><span class="chip-icon">🔬</span><span data-lang="en">Practical Learning</span><span data-lang="np">व्यावहारिक शिक्षा</span></div>
+      </div>
+      <div class="hero-btns fade-in delay-4">
+        <a href="#admissions" class="btn btn-primary">🎒 <span data-lang="en">Apply Now</span><span data-lang="np">अहिले नै भर्ना गर्नुहोस्</span></a>
+        <a href="#contact" class="btn btn-outline">📞 <span data-lang="en">Contact Us</span><span data-lang="np">सम्पर्क गर्नुहोस्</span></a>
+      </div>
+    </div>
+    <div class="hero-visual fade-in delay-2">
+      <div class="hero-img-card big">
+        <div class="img-placeholder" style="background:linear-gradient(135deg,#1565C0,#2196F3)">🏫<span data-lang="en">School Building</span><span data-lang="np">विद्यालय भवन</span></div>
+      </div>
+      <div class="hero-img-card small">
+        <div class="img-placeholder" style="background:linear-gradient(135deg,#388E3C,#66BB6A)">📚<span data-lang="en">Students Learning</span><span data-lang="np">विद्यार्थीहरू</span></div>
+      </div>
+      <div class="hero-img-card small">
+        <div class="img-placeholder" style="background:linear-gradient(135deg,#F57C00,#FFA726)">🎨<span data-lang="en">Fun Activities</span><span data-lang="np">क्रियाकलापहरू</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stat-item">
+    <span class="stat-num">200+</span>
+    <span class="stat-label"><span data-lang="en">Students</span><span data-lang="np">विद्यार्थी</span></span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num">15+</span>
+    <span class="stat-label"><span data-lang="en">Teachers</span><span data-lang="np">शिक्षकहरू</span></span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num">PG–8</span>
+    <span class="stat-label"><span data-lang="en">Classes</span><span data-lang="np">कक्षाहरू</span></span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num">10+</span>
+    <span class="stat-label"><span data-lang="en">Years of Excellence</span><span data-lang="np">उत्कृष्टताका वर्ष</span></span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">🏫 <span data-lang="en">About Us</span><span data-lang="np">हाम्रोबारे</span></div>
+      <h2 class="section-title" data-lang="en">Nurturing Young Minds Since Decades</h2>
+      <h2 class="section-title" data-lang="np">दशकौंदेखि युवा प्रतिभाको विकास</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-img-wrap">
+        <div class="about-main-img" style="background:linear-gradient(135deg,#E3F2FD,#BBDEFB);border-radius:var(--radius);height:320px;display:flex;align-items:center;justify-content:center;font-size:5rem;flex-direction:column;gap:12px">
+          🏫
+          <span style="font-size:1rem;font-weight:600;color:var(--sky-dark)" data-lang="en">Shree Little Paradise School</span>
+          <span style="font-size:0.9rem;font-weight:600;color:var(--sky-dark)" data-lang="np">श्री लिटल प्याराडाइज स्कूल</span>
+        </div>
+        <div class="about-badge-float">
+          <strong>10+</strong>
+          <span data-lang="en">Years of Service</span><span data-lang="np">सेवाका वर्षहरू</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <h3 data-lang="en">Welcome to Shree Little Paradise Basic Boarding School</h3>
+        <h3 data-lang="np">श्री लिटल प्याराडाइज आधारभूत बोर्डिङ्ग स्कूलमा स्वागत छ</h3>
+        <p data-lang="en">Nestled in the serene hills of Dadeldhura, Nepal, Shree Little Paradise Basic Boarding School is dedicated to providing quality education from Playgroup (PG) to Class 8. We believe in holistic development — shaping not just scholars, but responsible and compassionate human beings.</p>
+        <p data-lang="np">डडेलधुराको शान्त पहाडमा स्थित श्री लिटल प्याराडाइज आधारभूत बोर्डिङ्ग स्कूल प्लेग्रुप (PG) देखि कक्षा ८ सम्म गुणस्तरीय शिक्षा प्रदान गर्न समर्पित छ। हामी समग्र विकासमा विश्वास गर्छौं — केवल विद्वान मात्र नभई जिम्मेवार र सहानुभूतिशील मानवहरू निर्माण गर्छौं।</p>
+        <p data-lang="en">Our motto — <strong>"Marching towards the light"</strong> — reflects our commitment to guiding every child from darkness of ignorance toward the brilliance of knowledge, values, and opportunity.</p>
+        <p data-lang="np">हाम्रो आदर्श वाक्य — <strong>"प्रकाशतर्फ अग्रसर"</strong> — प्रत्येक बच्चालाई अज्ञानको अँध्यारोबाट ज्ञान, मूल्य र अवसरको उज्यालोतर्फ डोर्याउने हाम्रो प्रतिबद्धता झल्काउँछ।</p>
+      </div>
+    </div>
+    <div class="mv-grid">
+      <div class="mv-card">
+        <h4>🎯 <span data-lang="en">Our Mission</span><span data-lang="np">हाम्रो उद्देश्य</span></h4>
+        <p data-lang="en">To provide accessible, high-quality education blending academic excellence with character development in a safe, nurturing environment.</p>
+        <p data-lang="np">सुरक्षित र पोषणशील वातावरणमा शैक्षिक उत्कृष्टता र चरित्र विकासलाई जोड्दै सुलभ, उच्च गुणस्तरीय शिक्षा प्रदान गर्नु।</p>
+      </div>
+      <div class="mv-card green">
+        <h4>🔭 <span data-lang="en">Our Vision</span><span data-lang="np">हाम्रो दृष्टिकोण</span></h4>
+        <p data-lang="en">To be the leading school in Dadeldhura, recognized for producing confident, creative, and globally competent graduates.</p>
+        <p data-lang="np">डडेलधुराको अग्रणी विद्यालय बन्न, आत्मविश्वासी, सिर्जनात्मक र विश्व-सक्षम स्नातकहरू उत्पादनका लागि मान्यता प्राप्त गर्नु।</p>
+      </div>
+      <div class="mv-card gold">
+        <h4>💡 <span data-lang="en">Our Approach</span><span data-lang="np">हाम्रो दृष्टिकोण</span></h4>
+        <p data-lang="en">Child-centered learning, practical activities, moral education, and strong parent-teacher partnerships.</p>
+        <p data-lang="np">बालकेन्द्रित सिकाइ, व्यावहारिक क्रियाकलापहरू, नैतिक शिक्षा, र बलियो अभिभावक-शिक्षक साझेदारी।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ADMISSIONS -->
+<section id="admissions">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag gold">🎒 <span data-lang="en">Admissions</span><span data-lang="np">भर्ना</span></div>
+      <h2 class="section-title" data-lang="en">Join Our School Family</h2>
+      <h2 class="section-title" data-lang="np">हाम्रो विद्यालय परिवारमा सामेल हुनुहोस्</h2>
+      <p class="section-subtitle" data-lang="en">Simple 4-step process to get your child enrolled</p>
+      <p class="section-subtitle" data-lang="np">आफ्नो बच्चालाई भर्ना गर्न सरल ४-चरण प्रक्रिया</p>
+    </div>
+    <div class="admission-steps">
+      <div class="card step-card">
+        <div class="step-num">1</div>
+        <h4 data-lang="en">Visit School</h4>
+        <h4 data-lang="np">विद्यालय भ्रमण</h4>
+        <p data-lang="en">Come visit us and meet our teachers and staff</p>
+        <p data-lang="np">हाम्रो शिक्षकहरू र कर्मचारीहरूलाई भेट्न आउनुहोस्</p>
+      </div>
+      <div class="card step-card">
+        <div class="step-num">2</div>
+        <h4 data-lang="en">Fill Form</h4>
+        <h4 data-lang="np">फारम भर्नुहोस्</h4>
+        <p data-lang="en">Complete the admission application form</p>
+        <p data-lang="np">भर्ना आवेदन फारम पूरा गर्नुहोस्</p>
+      </div>
+      <div class="card step-card">
+        <div class="step-num">3</div>
+        <h4 data-lang="en">Submit Docs</h4>
+        <h4 data-lang="np">कागजात पेश गर्नुहोस्</h4>
+        <p data-lang="en">Birth certificate, photo, and previous reports</p>
+        <p data-lang="np">जन्म प्रमाणपत्र, फोटो, र पुराना रिपोर्टहरू</p>
+      </div>
+      <div class="card step-card">
+        <div class="step-num">4</div>
+        <h4 data-lang="en">Confirmation</h4>
+        <h4 data-lang="np">पुष्टि</h4>
+        <p data-lang="en">Receive confirmation and school materials</p>
+        <p data-lang="np">पुष्टि र विद्यालय सामग्री प्राप्त गर्नुहोस्</p>
+      </div>
+    </div>
+    <div class="admission-highlight">
+      <h3>🎉 <span data-lang="en">Admissions Open for 2083!</span><span data-lang="np">२०८३ का लागि भर्ना खुला!</span></h3>
+      <p data-lang="en">PG to Class 8 | Limited Seats Available | Scholarships Available for Meritorious Students</p>
+      <p data-lang="np">PG देखि कक्षा ८ | सीमित सिटहरू उपलब्ध | मेधावी विद्यार्थीहरूका लागि छात्रवृत्ति उपलब्ध</p>
+      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:1.5rem">
+        <a href="#contact" class="btn" style="background:white;color:var(--sky-dark)">📞 <span data-lang="en">Call for Inquiry</span><span data-lang="np">सोधपुछका लागि कल गर्नुहोस्</span></a>
+        <a href="#contact" class="btn btn-green">✅ <span data-lang="en">Apply Online</span><span data-lang="np">अनलाइन भर्ना गर्नुहोस्</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACADEMICS -->
+<section id="academics">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag green">📚 <span data-lang="en">Academics</span><span data-lang="np">शैक्षिक</span></div>
+      <h2 class="section-title" data-lang="en">Comprehensive Learning from PG to Class 8</h2>
+      <h2 class="section-title" data-lang="np">PG देखि कक्षा ८ सम्म व्यापक सिकाइ</h2>
+    </div>
+    <div class="classes-strip">
+      <div class="class-pill">PG</div>
+      <div class="class-pill">Nursery</div>
+      <div class="class-pill">LKG</div>
+      <div class="class-pill">UKG</div>
+      <div class="class-pill"><span data-lang="en">Class 1</span><span data-lang="np">कक्षा १</span></div>
+      <div class="class-pill"><span data-lang="en">Class 2</span><span data-lang="np">कक्षा २</span></div>
+      <div class="class-pill"><span data-lang="en">Class 3</span><span data-lang="np">कक्षा ३</span></div>
+      <div class="class-pill"><span data-lang="en">Class 4</span><span data-lang="np">कक्षा ४</span></div>
+      <div class="class-pill"><span data-lang="en">Class 5</span><span data-lang="np">कक्षा ५</span></div>
+      <div class="class-pill"><span data-lang="en">Class 6</span><span data-lang="np">कक्षा ६</span></div>
+      <div class="class-pill"><span data-lang="en">Class 7</span><span data-lang="np">कक्षा ७</span></div>
+      <div class="class-pill"><span data-lang="en">Class 8</span><span data-lang="np">कक्षा ८</span></div>
+    </div>
+    <div class="methods-grid">
+      <div class="card method-card">
+        <div class="method-icon blue">🔬</div>
+        <h4 data-lang="en">Practical Learning</h4>
+        <h4 data-lang="np">व्यावहारिक सिकाइ</h4>
+        <p data-lang="en">Hands-on experiments, projects, and real-world applications to make learning engaging and effective.</p>
+        <p data-lang="np">ह्यान्ड्स-अन प्रयोगहरू, परियोजनाहरू र वास्तविक-विश्व अनुप्रयोगहरूले सिकाइलाई आकर्षक र प्रभावकारी बनाउँछ।</p>
+      </div>
+      <div class="card method-card">
+        <div class="method-icon green">📋</div>
+        <h4 data-lang="en">Lesson Plan System</h4>
+        <h4 data-lang="np">पाठ योजना प्रणाली</h4>
+        <p data-lang="en">Structured lesson plans ensure comprehensive coverage of curriculum with measurable learning outcomes.</p>
+        <p data-lang="np">संरचित पाठ योजनाहरूले मापनयोग्य सिकाइ परिणामहरूसहित पाठ्यक्रमको व्यापक समावेशिता सुनिश्चित गर्दछ।</p>
+      </div>
+      <div class="card method-card">
+        <div class="method-icon gold">🙏</div>
+        <h4 data-lang="en">Moral Education</h4>
+        <h4 data-lang="np">नैतिक शिक्षा</h4>
+        <p data-lang="en">Values, respect, compassion, and ethical behavior are woven into everyday school life.</p>
+        <p data-lang="np">मूल्यहरू, सम्मान, करुणा र नैतिक व्यवहार दैनिक विद्यालय जीवनमा बुनिएको छ।</p>
+      </div>
+      <div class="card method-card">
+        <div class="method-icon blue">💻</div>
+        <h4 data-lang="en">Computer Classes</h4>
+        <h4 data-lang="np">कम्प्युटर कक्षाहरू</h4>
+        <p data-lang="en">Practical computer education preparing students for the digital world from an early age.</p>
+        <p data-lang="np">सानो उमेरदेखि नै डिजिटल संसारका लागि विद्यार्थीहरूलाई तयार पार्ने व्यावहारिक कम्प्युटर शिक्षा।</p>
+      </div>
+      <div class="card method-card">
+        <div class="method-icon green">📖</div>
+        <h4 data-lang="en">Bilingual Education</h4>
+        <h4 data-lang="np">द्विभाषी शिक्षा</h4>
+        <p data-lang="en">Strong foundations in both Nepali and English languages for future opportunities.</p>
+        <p data-lang="np">भविष्यका अवसरहरूका लागि नेपाली र अंग्रेजी दुवै भाषामा बलियो आधारशिला।</p>
+      </div>
+      <div class="card method-card">
+        <div class="method-icon gold">🎭</div>
+        <h4 data-lang="en">Extra-Curricular</h4>
+        <h4 data-lang="np">पाठ्येत्तर क्रियाकलापहरू</h4>
+        <p data-lang="en">Sports, arts, cultural programs, and debates to develop well-rounded personalities.</p>
+        <p data-lang="np">खेलकुद, कला, सांस्कृतिक कार्यक्रमहरू र वाद-विवादले सर्वांगीण व्यक्तित्व विकास गर्दछ।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">⭐ <span data-lang="en">Facilities</span><span data-lang="np">सुविधाहरू</span></div>
+      <h2 class="section-title" data-lang="en">Why Choose Little Paradise?</h2>
+      <h2 class="section-title" data-lang="np">लिटल प्याराडाइज किन छान्ने?</h2>
+    </div>
+    <div class="features-grid">
+      <div class="card feature-card">
+        <span class="feat-icon">🧼</span>
+        <h4 data-lang="en">Hygiene & Cleanliness</h4>
+        <h4 data-lang="np">सरसफाइ र स्वच्छता</h4>
+        <p data-lang="en">Immaculate school premises with regular sanitization, clean washrooms, and hygiene education programs.</p>
+        <p data-lang="np">नियमित सफाइ, सफा शौचालय र स्वच्छता शिक्षा कार्यक्रमहरूसहित सुव्यवस्थित विद्यालय परिसर।</p>
+      </div>
+      <div class="card feature-card">
+        <span class="feat-icon">🙏</span>
+        <h4 data-lang="en">Moral Education</h4>
+        <h4 data-lang="np">नैतिक शिक्षा</h4>
+        <p data-lang="en">Daily moral science classes, prayer, and character-building activities shape ethical, compassionate students.</p>
+        <p data-lang="np">दैनिक नैतिक विज्ञान कक्षाहरू, प्रार्थना र चरित्र-निर्माण गतिविधिहरूले नैतिक, सहानुभूतिशील विद्यार्थीहरू निर्माण गर्दछ।</p>
+      </div>
+      <div class="card feature-card">
+        <span class="feat-icon">📒</span>
+        <h4 data-lang="en">Homework Diary</h4>
+        <h4 data-lang="np">गृहकार्य डायरी</h4>
+        <p data-lang="en">Systematic homework diary keeps parents informed and helps students build discipline and time management.</p>
+        <p data-lang="np">व्यवस्थित गृहकार्य डायरीले अभिभावकहरूलाई सूचित राख्छ र विद्यार्थीहरूलाई अनुशासन र समय व्यवस्थापन सिक्न मद्दत गर्दछ।</p>
+      </div>
+      <div class="card feature-card">
+        <span class="feat-icon">💻</span>
+        <h4 data-lang="en">Computer Lab</h4>
+        <h4 data-lang="np">कम्प्युटर ल्याब</h4>
+        <p data-lang="en">Modern computer lab with internet access for practical digital literacy and typing skills.</p>
+        <p data-lang="np">व्यावहारिक डिजिटल साक्षरता र टाइपिङ सीपका लागि इन्टरनेट पहुँचसहित आधुनिक कम्प्युटर ल्याब।</p>
+      </div>
+      <div class="card feature-card">
+        <span class="feat-icon">🏆</span>
+        <h4 data-lang="en">Scholarships</h4>
+        <h4 data-lang="np">छात्रवृत्ति</h4>
+        <p data-lang="en">Merit-based and need-based scholarships ensure quality education is accessible to every deserving student.</p>
+        <p data-lang="np">योग्यता-आधारित र आवश्यकता-आधारित छात्रवृत्तिहरूले प्रत्येक योग्य विद्यार्थीलाई गुणस्तरीय शिक्षा सुलभ छ भन्ने सुनिश्चित गर्दछ।</p>
+      </div>
+      <div class="card feature-card">
+        <span class="feat-icon">⚽</span>
+        <h4 data-lang="en">Sports & Activities</h4>
+        <h4 data-lang="np">खेलकुद र क्रियाकलापहरू</h4>
+        <p data-lang="en">Regular sports, drawing, dance, singing and cultural programs to develop talents beyond academics.</p>
+        <p data-lang="np">शैक्षिक क्षेत्रभन्दा बाहिर प्रतिभाहरू विकास गर्न नियमित खेलकुद, चित्रकला, नृत्य, गायन र सांस्कृतिक कार्यक्रमहरू।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NOTICE BOARD -->
+<section id="notices">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">📢 <span data-lang="en">Notice Board</span><span data-lang="np">सूचना पाटी</span></div>
+      <h2 class="section-title" data-lang="en">Latest Announcements</h2>
+      <h2 class="section-title" data-lang="np">ताजा घोषणाहरू</h2>
+    </div>
+
+    <!-- Admin Panel -->
+    <div id="admin-panel" class="notice-admin">
+      <h3>⚙️ <span data-lang="en">Admin: Post a Notice</span><span data-lang="np">प्रशासक: सूचना पोस्ट गर्नुहोस्</span></h3>
+      <div class="notice-form">
+        <div class="form-group">
+          <label data-lang="en">Notice Title</label>
+          <label data-lang="np">सूचनाको शीर्षक</label>
+          <input type="text" id="noticeTitle" placeholder="Enter notice title / सूचनाको शीर्षक लेख्नुहोस्">
+        </div>
+        <div class="form-group">
+          <label data-lang="en">Date</label>
+          <label data-lang="np">मिति</label>
+          <input type="date" id="noticeDate">
+        </div>
+        <div class="form-group">
+          <label data-lang="en">Language</label>
+          <label data-lang="np">भाषा</label>
+          <select id="noticeLang">
+            <option value="en">English</option>
+            <option value="np">Nepali / नेपाली</option>
+            <option value="both">Both / दुवै</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label data-lang="en">Priority</label>
+          <label data-lang="np">प्राथमिकता</label>
+          <select id="noticePriority">
+            <option value="normal">Normal</option>
+            <option value="urgent">Urgent / अत्यावश्यक</option>
+          </select>
+        </div>
+        <div class="form-group full">
+          <label data-lang="en">Notice Content</label>
+          <label data-lang="np">सूचनाको सामग्री</label>
+          <textarea id="noticeContent" placeholder="Type notice content here... / यहाँ सूचनाको सामग्री लेख्नुहोस्..."></textarea>
+        </div>
+        <div class="form-group full">
+          <label data-lang="en">Upload Notice Image (Optional)</label>
+          <label data-lang="np">सूचना छवि अपलोड गर्नुहोस् (वैकल्पिक)</label>
+          <div class="file-upload-area">
+            <input type="file" id="noticeImage" accept="image/*" onchange="handleImageUpload(this)">
+            <p>📁 <span data-lang="en">Click to upload JPG/PNG image</span><span data-lang="np">JPG/PNG छवि अपलोड गर्न क्लिक गर्नुहोस्</span></p>
+            <p id="uploadedFileName" style="margin-top:6px;font-size:11px;color:var(--green-dark)"></p>
+          </div>
+        </div>
+        <div class="form-group full" style="display:flex;justify-content:flex-end;gap:10px">
+          <button class="btn btn-outline" onclick="clearNoticeForm()">
+            <span data-lang="en">Clear</span><span data-lang="np">हटाउनुहोस्</span>
+          </button>
+          <button class="btn btn-primary" onclick="postNotice()">
+            📢 <span data-lang="en">Post Notice</span><span data-lang="np">सूचना पोस्ट गर्नुहोस्</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Filter Bar -->
+    <div class="notice-filters">
+      <span style="font-size:13px;font-weight:600;color:var(--text-muted)"><span data-lang="en">Filter:</span><span data-lang="np">फिल्टर:</span></span>
+      <button class="filter-btn active" onclick="filterNotices('all', this)"><span data-lang="en">All</span><span data-lang="np">सबै</span></button>
+      <button class="filter-btn" onclick="filterNotices('en', this)"><span data-lang="en">English</span><span data-lang="np">अंग्रेजी</span></button>
+      <button class="filter-btn" onclick="filterNotices('np', this)"><span data-lang="en">Nepali</span><span data-lang="np">नेपाली</span></button>
+      <button class="filter-btn" onclick="filterNotices('urgent', this)" style="border-color:var(--coral);color:var(--coral)"><span data-lang="en">Urgent</span><span data-lang="np">अत्यावश्यक</span></button>
+    </div>
+
+    <div class="notices-list" id="noticesList"></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">🖼️ <span data-lang="en">Gallery</span><span data-lang="np">ग्यालेरी</span></div>
+      <h2 class="section-title" data-lang="en">Life at Little Paradise</h2>
+      <h2 class="section-title" data-lang="np">लिटल प्याराडाइजमा जीवन</h2>
+    </div>
+    <div class="gallery-filters">
+      <button class="filter-btn active" onclick="filterGallery('all', this)"><span data-lang="en">All</span><span data-lang="np">सबै</span></button>
+      <button class="filter-btn" onclick="filterGallery('classroom', this)">🏫 <span data-lang="en">Classroom</span><span data-lang="np">कक्षाकोठा</span></button>
+      <button class="filter-btn" onclick="filterGallery('activities', this)">🎨 <span data-lang="en">Activities</span><span data-lang="np">क्रियाकलापहरू</span></button>
+      <button class="filter-btn" onclick="filterGallery('events', this)">🎉 <span data-lang="en">Events</span><span data-lang="np">कार्यक्रमहरू</span></button>
+      <button class="filter-btn" onclick="filterGallery('sports', this)">⚽ <span data-lang="en">Sports</span><span data-lang="np">खेलकुद</span></button>
+    </div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">📞 <span data-lang="en">Contact Us</span><span data-lang="np">सम्पर्क गर्नुहोस्</span></div>
+      <h2 class="section-title" data-lang="en">Get In Touch</h2>
+      <h2 class="section-title" data-lang="np">सम्पर्कमा रहनुहोस्</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3 data-lang="en">Reach Us Anytime</h3>
+        <h3 data-lang="np">जुनसुकै बेलामा सम्पर्क गर्नुहोस्</h3>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div class="contact-detail">
+            <strong><span data-lang="en">Address</span><span data-lang="np">ठेगाना</span></strong>
+            <span data-lang="en">Aalital Rural Municipality-5, Gobas, Dadeldhura, Nepal</span>
+            <span data-lang="np">आलीताल गाउँपालिका-५, गोबास, डडेलधुरा, नेपाल</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div class="contact-detail">
+            <strong><span data-lang="en">Phone</span><span data-lang="np">फोन</span></strong>
+            <span>+977-XXXX-XXXXXX</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📧</div>
+          <div class="contact-detail">
+            <strong>Email</strong>
+            <span>info@littleparadiseschool.edu.np</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">⏰</div>
+          <div class="contact-detail">
+            <strong><span data-lang="en">Office Hours</span><span data-lang="np">कार्यालय समय</span></strong>
+            <span data-lang="en">Monday–Friday: 9:00 AM – 4:00 PM</span>
+            <span data-lang="np">सोमबार - शुक्रवार: बिहान ९:०० – अपराह्न ४:०० बजे</span>
+          </div>
+        </div>
+        <div class="map-embed">
+          <div style="width:100%;height:220px;background:linear-gradient(135deg,#E3F2FD,#BBDEFB);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;border-radius:var(--radius)">
+            <span style="font-size:3rem">🗺️</span>
+            <span style="font-weight:600;color:var(--sky-dark);font-size:0.9rem" data-lang="en">Aalital-5, Gobas, Dadeldhura, Nepal</span>
+            <span style="font-weight:600;color:var(--sky-dark);font-size:0.9rem" data-lang="np">आलीताल-५, गोबास, डडेलधुरा, नेपाल</span>
+            <a href="https://www.google.com/maps/search/Dadeldhura+Nepal" target="_blank" class="btn btn-outline" style="font-size:12px;padding:6px 16px">
+              <span data-lang="en">View on Google Maps</span><span data-lang="np">गुगल म्यापमा हेर्नुहोस्</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form">
+        <h3>✉️ <span data-lang="en">Send Us a Message</span><span data-lang="np">हामीलाई सन्देश पठाउनुहोस्</span></h3>
+        <div class="notice-form">
+          <div class="form-group full">
+            <label data-lang="en">Your Name</label>
+            <label data-lang="np">तपाईंको नाम</label>
+            <input type="text" id="cName" placeholder="Full Name / पुरा नाम">
+          </div>
+          <div class="form-group">
+            <label data-lang="en">Phone Number</label>
+            <label data-lang="np">फोन नम्बर</label>
+            <input type="tel" id="cPhone" placeholder="+977 XXXXXXXXXX">
+          </div>
+          <div class="form-group">
+            <label data-lang="en">Email (Optional)</label>
+            <label data-lang="np">इमेल (वैकल्पिक)</label>
+            <input type="email" id="cEmail" placeholder="your@email.com">
+          </div>
+          <div class="form-group full">
+            <label data-lang="en">Message</label>
+            <label data-lang="np">सन्देश</label>
+            <textarea id="cMessage" placeholder="Your message here... / तपाईंको सन्देश यहाँ..."></textarea>
+          </div>
+          <div class="form-group full">
+            <button class="btn btn-primary" onclick="sendContact()" style="width:100%;justify-content:center">
+              📨 <span data-lang="en">Send Message</span><span data-lang="np">सन्देश पठाउनुहोस्</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:0.8rem">
+          <div class="nav-logo" style="background:rgba(255,255,255,0.2)">LP</div>
+          <div>
+            <h3 style="font-size:0.95rem">Shree Little Paradise</h3>
+            <p style="font-size:0.75rem;opacity:0.65;margin:0">Basic Boarding School</p>
+          </div>
+        </div>
+        <p data-lang="en">"Marching towards the light" — Building the future of Nepal, one child at a time from Dadeldhura.</p>
+        <p data-lang="np">"प्रकाशतर्फ अग्रसर" — डडेलधुराबाट एक-एक बच्चालाई नेपालको भविष्य निर्माण गर्दै।</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-lang="en">Quick Links</h4>
+        <h4 data-lang="np">छिटो लिंकहरू</h4>
+        <a href="#home"><span data-lang="en">Home</span><span data-lang="np">गृहपृष्ठ</span></a>
+        <a href="#about"><span data-lang="en">About Us</span><span data-lang="np">हाम्रोबारे</span></a>
+        <a href="#admissions"><span data-lang="en">Admissions</span><span data-lang="np">भर्ना</span></a>
+        <a href="#academics"><span data-lang="en">Academics</span><span data-lang="np">शैक्षिक</span></a>
+      </div>
+      <div class="footer-col">
+        <h4 data-lang="en">Explore</h4>
+        <h4 data-lang="np">अन्वेषण गर्नुहोस्</h4>
+        <a href="#features"><span data-lang="en">Facilities</span><span data-lang="np">सुविधाहरू</span></a>
+        <a href="#notices"><span data-lang="en">Notices</span><span data-lang="np">सूचनाहरू</span></a>
+        <a href="#gallery"><span data-lang="en">Gallery</span><span data-lang="np">ग्यालेरी</span></a>
+        <a href="#contact"><span data-lang="en">Contact</span><span data-lang="np">सम्पर्क</span></a>
+      </div>
+      <div class="footer-col">
+        <h4 data-lang="en">Contact</h4>
+        <h4 data-lang="np">सम्पर्क</h4>
+        <a href="#">📍 <span data-lang="en">Dadeldhura, Nepal</span><span data-lang="np">डडेलधुरा, नेपाल</span></a>
+        <a href="tel:+977">📞 +977-XXXX-XXXXXX</a>
+        <a href="mailto:info@littleparadiseschool.edu.np">📧 info@school.edu.np</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-lang="en">© 2024 Shree Little Paradise Basic Boarding School, Dadeldhura, Nepal. All rights reserved.</p>
+      <p data-lang="np">© २०२४ श्री लिटल प्याराडाइज आधारभूत बोर्डिङ्ग स्कूल, डडेलधुरा, नेपाल। सर्वाधिकार सुरक्षित।</p>
+        <p class="designer">
+      Developed by <a href="https://www.greenunlockacademy.com/" target="_blank">Green Unlock Tech Solutions</a>
+      &nbsp;·&nbsp; 📞 <a href="tel:9743266066"> Prashant Uprety: 9743266066</a>
+    </p>
+    </div>
+  </div>
+</footer>
+
+<!-- ADMIN TOGGLE BUTTON -->
+<button class="admin-toggle-btn" onclick="toggleAdmin()">⚙️ Admin</button>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <div class="lightbox-content" onclick="event.stopPropagation()">
+    <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+    <div id="lightboxContent"></div>
+  </div>
+</div>
+
+<!-- NOTICE MODAL -->
+<div class="modal-overlay" id="noticeModal">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h3 id="modalTitle">Notice Title</h3>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
